@@ -1,0 +1,25 @@
+<link href="https://24-pos.com/bandon/assets/css/slip_css.css" rel="stylesheet" type="text/css" />
+<h4 class="c">รายงานสรุปยอดซื้อลูกค้า 19/12/2569 - 19/12/2569</h4>
+<table class="under" border="1">
+  <tr class="bg_gr">
+    <th class="c">#</th>
+    <th class="c">รหัส</th>
+    <th class="c">ลูกค้า</th>
+    <th class="c">จำนวนบิลรวม</th>
+    <th class="c">ยอดซื้อรวม</th>
+  </tr>
+  <tr>
+    <td class="c">1</td>
+    <td>000</td>
+    <td>ทั่วไป</td>
+    <td class="r">12</td>
+    <td class="r">816.00</td>
+  </tr>
+  <tr>
+    <td class="c">2</td>
+    <td>34</td>
+    <td>บัวเงา  วงค์ลังกา</td>
+    <td class="r">1</td>
+    <td class="r">97.00</td>
+  </tr>
+</table>

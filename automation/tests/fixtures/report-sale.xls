@@ -1,0 +1,52 @@
+<link href="https://24-pos.com/bandon/assets/css/slip_css.css" rel="stylesheet" type="text/css" />
+<h4 class="c">รายงานการขายสินค้า 19/12/2569 - 19/12/2569</h4>
+<table class="under" border="1">
+  <tr>
+    <th class="c" rowspan="2" width="40px"></th>
+    <th class="c" rowspan="2" width="80px">วันที่</th>
+    <th class="c" rowspan="2" width="100px">เลขที่เอกสาร</th>
+    <th class="c" rowspan="2">หมายเหตุ</th>
+    <th class="c" rowspan="2" width="90px">ยอดขาย</th>
+    <th class="c" colspan="6">การชำระเงิน</th>
+    <th class="c" rowspan="2" width="90px">รวมยอดชำระตามบิล</th>
+    <th class="c" rowspan="2" width="90px">ชำระแล้วทั้งหมด</th>
+    <th class="c" rowspan="2" width="90px">ยอดค้างชำระปัจจุบัน</th>
+  </tr>
+  <tr>
+    <th class="c" width="90px">เงินเชื่อ</th>
+    <th class="c" width="90px">เงินสด</th>
+    <!-- <th class="c" width="90px">เช็ค</th>
+    <th class="c" width="90px">โอน</th>
+    <th class="c" width="90px">บัตรเครดิต</th> -->
+    <th class="c" width="90px">บัตรสวัสดิการแห่งรัฐ</th><th class="c" width="90px">สถาบันการเงินชุมชน</th><th class="c" width="90px">สแกนจ่าย</th><th class="c" width="90px">คนละครึ่ง</th>
+  </tr>
+  <tr>
+    <td class="c">1</td>
+    <td class="c">19/12/2569</td>
+    <td>DOC001</td>
+    <td></td>
+    <td class="r bg_gray">1,000.00</td>
+    <td class="r">100.00</td>
+    <td class="r">600.00</td>
+    <!-- <td class="r">-</td>
+    <td class="r">-</td>
+    <td class="r">-</td> -->
+    <td class="r">150.00</td><td class="r">200.00</td><td class="r">50.00</td><td class="r">0.00</td>
+    <td class="r bg_gray">1,000.00</td>
+    <td class="r bg_gray">1,000.00</td>
+    <td class="r bg_gray redtext">0.00</td>
+  </tr>
+  <tr>
+    <th colspan="4">รวม</th>
+    <th class="r">1,000.00</th>
+    <th class="r">100.00</th>
+    <th class="r">600.00</th>
+    <!-- <th class="r">0.00</th>
+    <th class="r">0.00</th>
+    <th class="r">0.00</th> -->
+    <th class="r">150.00</th><th class="r">200.00</th><th class="r">50.00</th><th class="r">0.00</th>
+    <th class="r">1,000.00</th>
+    <th class="r">1,000.00</th>
+    <th class="r">0.00</th>
+  </tr>
+</table>

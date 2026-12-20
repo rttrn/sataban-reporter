@@ -1,0 +1,18 @@
+
+ <h5 class="c">รายงานยอดขายสินค้าระหว่างวันที่ 20 ธันวาคม 2569 ถึง 20 ธันวาคม 2569</h5>
+<h5 class="c"></h5>
+<h5 class="c"></h5>
+<table class="under">
+
+  <thead>
+  	<tr>
+  		<th class="c">ลำดับ</th>
+  		<th class="c">รหัสสินค้า</th><th class="c">ชื่อสินค้า</th><th class="c">จำนวนขาย</th><th class="c">ราคาทุนเฉลี่ย</th><th class="c">ยอดรวมต้นทุน</th><th class="c">ราคาขาย</th><th class="c">ส่วนลดรวม</th><th class="c">ยอดก่อน ภพ.</th><th class="c">ภาษี</th><th class="c">ยอดรวมราคาขาย</th><th class="c">กำไร</th><th class="c">ยอดคงเหลือ</th>        
+  	</tr>
+  </thead>
+	
+                <tr class="bg_gr">
+                  <th class="c">รวม</th>
+					<th></th><th></th><th class="r">0.00</th><th></th><th class="r">0.00</th><th></th><th class="r">0.00</th><th class="r">0.00</th><th class="r">0.00</th><th class="r">0.00</th><th class="r">0.00</th><th></th>                </tr>
+</table>
+

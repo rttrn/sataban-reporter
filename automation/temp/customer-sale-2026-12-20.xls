@@ -1,0 +1,16 @@
+
+ <link href="https://24-pos.com/bandon/assets/css/slip_css.css" rel="stylesheet" type="text/css" />
+        <h4 class="c">รายงานสรุปยอดซื้อลูกค้า 20/12/2569 - 20/12/2569</h4>
+
+        <table class="under" border="1">
+            <tr class="bg_gr">
+                <th class="c">#</th>
+                <th class="c">รหัส</th>
+                <th class="c">ลูกค้า</th>
+                <th class="c">จำนวนบิลรวม</th>
+                <th class="c">ยอดซื้อรวม</th>
+            </tr>
+
+            
+
+        </table>
